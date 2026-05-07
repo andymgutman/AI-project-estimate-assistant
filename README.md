@@ -2,10 +2,6 @@
 
 ## The problem this solves
 
-I've spent years watching teams underestimate projects — not because they were careless, but because estimation is usually done informally, assumptions stay implicit, and risks only surface after they've already caused damage.
-
-I started as a software engineer, transitioned into program and project management, and over time ran progressively larger and more complex initiatives. The pattern I kept seeing: teams would commit to a timeline based on a brief conversation, without ever explicitly stating what had to be true for that timeline to hold. When something changed — an integration was more complex than expected, a dependency was unavailable, a requirement was ambiguous — there was no structured way to understand the impact.
-
 This tool applies the analytical framework a senior PM would use — scope decomposition, RAID analysis, explicit assumptions, confidence scoring — and makes it available to anyone with a project brief and five seconds.
 
 ---
@@ -111,7 +107,7 @@ The app opens with a **Dev / Live toggle** in the sidebar. Dev mode loads from `
 
 **`components.html` for the interactive tree.** Streamlit's native button component applies CSS that can't be reliably overridden — centered text, visible borders, active-state outlines. The entire interactive tree (epics, stories, expand/collapse, RAID detail) is rendered as a single self-contained HTML/JS component. Streamlit only handles the outer chrome. This is a real constraint of building non-standard UIs in Streamlit and the workaround is worth understanding.
 
-**Dev/prod toggle in the sidebar.** Flipping between local JSON and live API without editing code was important for iterating on the UI cheaply. At ~$0.15/call, 20 UI iterations during development would have cost $3. The saved JSON approach made the entire UI iteration cycle free.
+**Dev/prod toggle in the sidebar.** Flipping between local JSON and live API without editing code was important for iterating on the UI cheaply. 
 
 ---
 
@@ -143,6 +139,6 @@ A few things that surprised me:
 
 **Andrew Gutman**  
 MS Computer Science · Career path: Software Engineer → Program/Project Management  
-Built as part of a personal AI learning portfolio — applying LLMs to problems I've spent years solving manually.
+Built as part of a personal AI learning portfolio — applying LLMs to problems 
 
 [GitHub](https://github.com/andymgutman) · [LinkedIn](https://linkedin.com/in/amgtechpm/)
